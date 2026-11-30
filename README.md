@@ -63,7 +63,7 @@ My current research direction explores how **AI, formal models, and cybernetic p
 
 ### AI-Driven Intrusion Detection & Forensic Reconstruction
 
-My current research direction investigates the possibility of combining:
+> My current research direction investigates the possibility of combining:
 
 **Artificial Intelligence + Formal Models + Cybernetics + Digital Forensics**
 
