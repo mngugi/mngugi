@@ -45,17 +45,17 @@ My current research direction explores how **AI, formal models, and cybernetic p
 
 ## 🧪 Selected Work
 
-* **Cybernetic Theory Lab** – Experimental and theoretical work connecting cybernetic systems with graph theory, information theory, control, learning, stochastic processes, and formal methods.
+* **Cybernetic Theory Lab**: Experimental and theoretical work connecting cybernetic systems with graph theory, information theory, control, learning, stochastic processes, and formal methods.
 
-* **AI Forensics** – Exploration of artificial intelligence in digital forensic analysis, evidence interpretation, and cybercrime investigation.
+* **AI Forensics**: Exploration of artificial intelligence in digital forensic analysis, evidence interpretation, and cybercrime investigation.
 
-* **ML Cybersecurity** – Machine-learning approaches to cybersecurity problems, including detection and classification.
+* **ML Cybersecurity**: Machine-learning approaches to cybersecurity problems, including detection and classification.
 
-* **Web Vulnerability Research** – Practical security research, vulnerability analysis, exploitation concepts, and mitigation.
+* **Web Vulnerability Research**: Practical security research, vulnerability analysis, exploitation concepts, and mitigation.
 
-* **Systems Programming** – C, Linux, memory, processes, and low-level computing concepts.
+* **Systems Programming**: C, Linux, memory, processes, and low-level computing concepts.
 
-* **Theory of Computation** – Automata, formal languages, computational models, and their application to cybersecurity.
+* **Theory of Computation**: Automata, formal languages, computational models, and their application to cybersecurity.
 
 ---
 
