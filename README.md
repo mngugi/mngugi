@@ -131,6 +131,7 @@ The broader objective is to investigate how intelligent systems can move beyond 
 * Privacy & Trustworthy AI
 * Web & Application Security
 * Forensic Evidence & Reconstruction
+* Quantum Computing Security 
 
 ---
 
